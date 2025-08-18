@@ -1,5 +1,5 @@
 # Smart-SIP
-This is an embedded system I built in 2021. It is a ESP32 microcontroller embedded onto a custom PCB that reads the load acting on the surgical robot's tool.
+This is an embedded system I built in 2021. It is a ESP32 microcontroller embedded onto a custom designed PCB that reads the load acting on the surgical robot's tool.
 The device measures the load using 3 load cells then outputs the data wirelessly to the local network.
 Software used: Arduino IDE + 2021 KiCAD
 
