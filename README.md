@@ -1,2 +1,19 @@
 # Smart-SIP
-This is an embedded system I built for capstone. It is a ESP32 microcontroller embedded onto a custom PCB that reads the load acting on the surgical robot's tool and outputs the data to wirelessly to the local network.
+This is an embedded system I built for capstone. It is a ESP32 microcontroller embedded onto a custom PCB that reads the load acting on the surgical robot's tool.
+The device measures the load using 3 load cells then outputs the data wirelessly to the local network.
+Software used: Arduino IDE + 2021 KiCAD
+
+The custom PCB also supports firmware updates via the Micro B USB port soldered on the PCB.
+The PCB has 2 pushbuttons: S1 and S2
+                          Tap S1 to reset the PCB
+                          While pressing S2 tap S1 to upload new firmware to the MCU (not usually necessary because of CP2102N USB-to-UART chip)
+I use CP210x_Universal_Windows_Driver to enable my PC to see the COM port of my PCB and upload new firmware via the Arduino IDE
+
+Within the data folder is a HTML file that designs the user interface and graph of the data.
+The PCB supports RS485 half-duplex communication though the code has been phased out of the final code.
+
+Final_Code.ino connects to local WiFi, measures the load, and graphs the data
+Loadcell_calib.ino is what I used to calibrate the loadcells
+RS485_Arduino.ino and RS485_ESP32.ino were used to test RS485 communication in the prototype stage
+
+Remove capacitor C15 from the PCB schematic for it to function.
