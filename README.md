@@ -3,7 +3,7 @@ This is an embedded system I built for capstone. It is a ESP32 microcontroller e
 The device measures the load using 3 load cells then outputs the data wirelessly to the local network.
 Software used: Arduino IDE + 2021 KiCAD
 
-The custom 4 layer PCB also supports firmware updates via the Micro B USB port soldered on the PCB.
+The custom 4-layer PCB also supports firmware updates via the Micro B USB port soldered on the PCB.
 The PCB has 2 pushbuttons: S1 and S2
                           Tap S1 to reset the PCB.
                           While pressing S2 tap S1 to upload new firmware to the MCU (not usually necessary because of CP2102N USB-to-UART chip).
