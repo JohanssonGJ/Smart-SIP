@@ -17,3 +17,6 @@ Loadcell_calib.ino is what I used to calibrate the loadcells.
 RS485_Arduino.ino and RS485_ESP32.ino were used to test RS485 communication in the prototype stage.
 
 Remove capacitor C15 from the PCB schematic for it to function.
+
+The first image of the images folder shows copies of the custom PCB before all the parts were soldered.
+The second image shows the 3D-printed housing that holds the 3 load cells, robot connector and later the PCB.
