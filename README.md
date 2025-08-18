@@ -26,8 +26,8 @@ The first image of the images folder shows copies of the custom PCB before all t
 The second image shows the 3D-printed housing that holds the 3 load cells, robot connector and later the PCB.
 
 The third image shows the output with a working button that noted down the load value in lbs when the button was pressed while viewed from a phone.
-![Housing](Images/Housing.png)
 ![PCBs](Images/PCBs.png)
+![Housing](Images/Housing.png)
 ![Output](Images/Output.png)
 
 
